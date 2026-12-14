@@ -5,6 +5,10 @@ pipeline {
         maven 'Maven3'
     }
 
+    environment {
+        SONAR_USER_HOME = 'C:\\sonar-cache'
+    }
+
     stages {
         stage('Checkout') {
             steps {
